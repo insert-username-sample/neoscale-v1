@@ -1,0 +1,41 @@
+:root {
+  --neon-orange: #fc7b06;
+  --jet-black: #0A0A0B;
+  --background: #F5F5F5;
+  /* Off-white */
+  --foreground: #0A0A0B;
+  --white: #FFFFFF;
+  --card-bg: #FFFFFF;
+}
+
+@media (prefers-color-scheme: dark) {
+
+  /* User requested forced light theme look, but we can keep dark mode variables just in case, 
+     or override them to match the "light theme" request if they want it permanent. 
+     For now, I will make the "dark" scheme also use the light theme values 
+     because the user explicitly asked for "off white... the whole theme". */
+  :root {
+    --background: #F5F5F5;
+    --foreground: #0A0A0B;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: var(--font-space-grotesk), sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
